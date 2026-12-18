@@ -11,5 +11,4 @@ wheels/
 
 # Project File / Directory
 output
-BPS_Dataset
-peta_batas_administrasi
+data/batas_provinsi.geojson

@@ -4,7 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12.12"
-dependencies = []
+dependencies = [
+    "cartopy>=0.26.0",
+    "geoplot>=0.5.1",
+    "mapclassify>=2.11.0",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
+    "pillow>=13.0.0",
+    "seaborn>=0.13.2",
+]
 
 [dependency-groups]
 dev = [
